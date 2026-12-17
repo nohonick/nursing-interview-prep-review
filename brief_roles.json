@@ -1,0 +1,79 @@
+{
+  "registered-nurse": {
+    "focus": "Give a clear handoff, explain one change in priorities and show how you closed a loop.",
+    "prep": ["Highlight where the posting describes team responsibilities and the types of patients on the unit.", "Choose a handoff where you owned a specific piece of follow-up. Summarize the next step in one sentence."],
+    "new": [["Feedback", "What did you change on your next clinical shift after receiving feedback?"], ["Teamwork", "What was your part in a tricky rotation handoff, and how did you check the team understood it?"]],
+    "experienced": [["Prioritization", "Tell me about a time a shift plan fell apart and you helped reset responsibilities."], ["Speaking up", "Describe a correction you made when an instruction or handoff had a gap."]],
+    "switch": [["Learning a skill", "What did your current setting teach you that transfers here, and what would you need to learn with a preceptor?"], ["Teamwork", "Give an example of joining a new team and learning how its handoffs actually worked."]]
+  },
+  "critical-care-nurse": {
+    "focus": "Describe what changed, what you communicated and how you sought backup when something was unfamiliar.",
+    "prep": ["Pick a story about noticing a trend or gap and escalating appropriately without giving a treatment protocol.", "List one unfamiliar high-acuity workflow and ask how readiness is signed off during orientation."],
+    "new": [["Speaking up", "During simulation or a clinical shift, when did you ask for a second set of eyes?"], ["Feedback", "What debrief feedback made you notice or communicate uncertainty differently the next time?"]],
+    "experienced": [["Prioritization", "Tell me about a high-acuity shift when the initial priorities changed. How did you reset with the team?"], ["Teamwork", "What did you do when two team members had a different understanding of the plan?"]],
+    "switch": [["Learning a skill", "Which safety habit from your current unit will transfer to critical care, and which ICU competency would you learn under supervision?"], ["Speaking up", "Show how you escalated a change in your previous role. What information helped the receiving team?"]]
+  },
+  "emergency-room-nurse": {
+    "focus": "Show what you do with interruptions, incomplete information and short handoffs.",
+    "prep": ["Rehearse a 30-second handoff from a real shift or simulation that flags one unknown and who will follow up.", "Pick one example of managing an interruption without losing track of your original task."],
+    "new": [["Teamwork", "What did you do when multiple people needed help during a clinical or simulation exercise?"], ["Patient communication", "How did you keep someone informed when you didn't yet know what would happen next?"]],
+    "experienced": [["Prioritization", "Describe an interruption that changed your priorities. How did you keep the original task from disappearing?"], ["Speaking up", "Tell me about a short ED handoff that lacked a key fact. What happened when you asked about it?"]],
+    "switch": [["Learning a skill", "Which habit from your old unit transfers to the ED, and where would you need orientation before working independently?"], ["Patient communication", "What example from your old setting shows you can give a calm update despite uncertainty?"]]
+  },
+  "labor-delivery-nurse": {
+    "focus": "Translate family communication, changing preferences and collaboration into concrete examples.",
+    "prep": ["Pick an example when someone changed their preference and you confirmed it before relaying it.", "Prepare a question about how preceptors coach communication when plans change quickly."],
+    "new": [["Patient communication", "What did you do in a rotation when a family member was worried about an unexpected change?"], ["Feedback", "What feedback taught you to check understanding rather than assume it?"]],
+    "experienced": [["Patient communication", "How did you relay a changed preference to the team while keeping the patient informed?"], ["Teamwork", "Describe a time people had different expectations of who would update a family. How did you help clarify it?"]],
+    "switch": [["Learning a skill", "Which communication skill from your current unit transfers to L&D, and what would you need supervised practice on?"], ["Teamwork", "Give a previous-team example that shows how you communicate when a family and care team hear different versions of a plan."]]
+  },
+  "perioperative-nurse": {
+    "focus": "Talk through a discrepancy, role ownership and what you have actually been trained to do.",
+    "prep": ["Use a checklist or handoff story where a small discrepancy changed what the team did next.", "Separate observed procedures and skills you performed. Ask about supported case exposure before sign-off."],
+    "new": [["Speaking up", "In simulation or clinicals, when did a checklist make you pause and ask a question?"], ["Teamwork", "How did you confirm who had the next step during a procedure or group activity?"]],
+    "experienced": [["Speaking up", "Tell me about a procedural discrepancy you raised. How did you confirm it was settled?"], ["Feedback", "What feedback from a procedural team changed the way you prepared next time?"]],
+    "switch": [["Learning a skill", "Which safety routine from bedside transfers to the OR, and which skills would you learn through supervised cases?"], ["Teamwork", "Give an example of working across roles under time pressure without skipping a clarification."]]
+  },
+  "nursing-assistant-cna": {
+    "focus": "Be clear about what you observed, what you could do and what you reported to a nurse.",
+    "prep": ["Prepare one observation-and-report example where you can identify who received the information.", "Choose a different example of protecting privacy or asking a person how they'd prefer to receive help."],
+    "new": [["Patient communication", "From training, school or past work, tell me about a time you protected someone's dignity while offering help."], ["Speaking up", "Describe a moment you checked what you were allowed to do before taking an action."]],
+    "experienced": [["Speaking up", "What did you notice on a shift, who did you tell, and how did you confirm it was heard?"], ["Prioritization", "What did you do when two requests competed for your time and one needed the nurse's guidance?"]],
+    "switch": [["Learning a skill", "Which routine from your previous setting helps you here, and where do duties or reporting lines differ?"], ["Teamwork", "Tell me how you learned an unfamiliar team's assignment and handoff habits."]]
+  },
+  "licensed-practical-nurse": {
+    "focus": "Show how you communicate a change, pass unfinished work across shifts and check supervision boundaries.",
+    "prep": ["Find the posting's own wording for supervision and handoff responsibilities. Don't generalize scope across sites.", "Pick a story where checking with an RN kept the next action clear."],
+    "new": [["Speaking up", "What did you clarify with a supervising nurse during clinical placement?"], ["Teamwork", "How did you pass along an unfinished item and confirm who was following up?"]],
+    "experienced": [["Patient communication", "Tell me about a concern you heard from a resident or family that needed another team member's help."], ["Speaking up", "Describe a decision where you checked the boundary of your role before handing it off."]],
+    "switch": [["Learning a skill", "Which LPN/LVN duties in the posting differ from your last setting, and how would you confirm expectations?"], ["Teamwork", "What story shows you can keep responsibilities clear when reporting lines are new?"]]
+  },
+  "home-health-nurse": {
+    "focus": "Show independent visit preparation with a clear escalation and follow-up plan when you're on your own.",
+    "prep": ["Select an example with a barrier at arrival and show how you relayed it remotely.", "Ask who covers questions in the field and how acknowledging an escalated issue is handled."],
+    "new": [["Patient communication", "From a placement or other job, what did you do to check someone understood instructions they had to use on their own?"], ["Speaking up", "Tell me about a time you had to reach a supervisor while you were working independently."]],
+    "experienced": [["Prioritization", "What changed unexpectedly across your visits, and how did you explain the resulting plan?"], ["Teamwork", "Tell me about an issue you couldn't solve during a home visit. How did you confirm who owned the follow-up?"]],
+    "switch": [["Learning a skill", "How would you translate bedside follow-up habits to home visits, and what support would you ask for in orientation?"], ["Patient communication", "Which teaching example from your old setting shows you can adapt a plan to what someone can do at home?"]]
+  },
+  "nurse-manager": {
+    "focus": "Show fair decisions, observable coaching and what you checked after making a change.",
+    "prep": ["Bring one coaching example and one operational tradeoff. Keep individual teammates anonymous.", "Use a real before-and-after observation or metric when you have one; say what you did not measure."],
+    "new": [["Feedback", "If you're new to management, tell me about an informal leadership moment where someone acted on your feedback."], ["Teamwork", "What did you do as a charge nurse or project lead when the team disagreed about priorities?"]],
+    "experienced": [["Feedback", "Describe a staff coaching conversation and what you checked afterward to see whether it helped."], ["Prioritization", "Show how you made a transparent decision when staffing or time couldn't cover every request."]],
+    "switch": [["Learning a skill", "What leadership habit transfers to this service line, and how would you learn its staffing and workflow before changing them?"], ["Conflict", "Describe when you inherited a disagreement. What did you ask before making a decision?"]]
+  },
+  "nurse-practitioner": {
+    "focus": "Explain uncertainty, consultation and who owns follow-up without overclaiming scope or experience.",
+    "prep": ["Bring a non-identifying example of a second opinion changing your next step.", "Ask who provides early consultation, backup and follow-up support in this practice."],
+    "new": [["Speaking up", "In supervised work, when did you recognize the need for another perspective before proceeding?"], ["Patient communication", "How did you explain uncertainty and check what a person thought would happen next?"]],
+    "experienced": [["Teamwork", "Tell me about a follow-up gap you spotted between teams and how you clarified ownership."], ["Speaking up", "Describe a case in which you changed course after consultation. What prompted the conversation?"]],
+    "switch": [["Learning a skill", "What transfers from your current practice, and which local collaboration or escalation expectations would you verify first?"], ["Patient communication", "What previous example shows how you can talk through uncertainty when a care workflow is new to you?"]]
+  },
+  "clinical-nurse-specialist": {
+    "focus": "Connect a practice gap to a small change, stakeholder feedback and a measure that actually means something.",
+    "prep": ["Choose a project that lets you distinguish education attendance from a change in team behavior.", "Bring one example of revising a rollout after feedback, without inventing a metric or outcome."],
+    "new": [["Learning a skill", "Which school or placement project taught you to test a practice change before calling it effective?"], ["Feedback", "What stakeholder feedback made you change how you introduced a new idea?"]],
+    "experienced": [["Teamwork", "Which colleagues did you involve before testing a change, and how did their input affect the design?"], ["Feedback", "Describe a rollout that didn't go as planned and the evidence that made you change it."]],
+    "switch": [["Learning a skill", "Which quality-improvement skill travels to this specialty, and what local evidence or frontline input would you seek first?"], ["Teamwork", "Describe how you entered an unfamiliar team and learned which measures mattered to them."]]
+  }
+}

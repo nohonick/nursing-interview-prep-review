@@ -1,0 +1,86 @@
+{
+  "050625": {
+    "slug": "cedars-sinai-medical-center",
+    "name": "Cedars-Sinai Medical Center",
+    "region": "Los Angeles, CA",
+    "source": "https://careers.cshs.org/en/nursing-new-grads",
+    "label": "Cedars-Sinai new graduate nursing page",
+    "facts": [
+      "The employer describes a full-time new-graduate RN residency lasting approximately one year, with workshops and precepted orientation on the assigned unit.",
+      "The employer asks applicants to include clinical rotation details on their resume and to have California RN licensure before the program begins. Read the current posting for all requirements."
+    ],
+    "angle": "Build a one-line inventory of your clinical rotations by unit and hours. Choose a single story where feedback changed a later shift, and be ready to explain which part you owned.",
+    "prompt": "Tell me about a time you changed the way you worked after a preceptor gave you feedback.",
+    "ask": "After precepted orientation, how does the unit help residents request feedback or extra support?"
+  },
+  "050262": {
+    "slug": "ronald-reagan-ucla-medical-center",
+    "name": "Ronald Reagan UCLA Medical Center",
+    "region": "Los Angeles, CA",
+    "source": "https://www.uclahealthcareers.org/nursing-new-graduates/",
+    "label": "UCLA Health new-graduate careers page",
+    "facts": [
+      "UCLA Health lists Ronald Reagan UCLA Medical Center among its residency locations and says unit availability changes by cohort.",
+      "UCLA Health describes unit-based orientation and support from clinical educators and clinical nurse specialists. Assignment depends in part on the candidate's background and the system's immediate needs."
+    ],
+    "angle": "Prepare one case for your preferred unit and a second example that travels across units. If you're flexible about placement, choose alternatives you would actually accept and explain why.",
+    "prompt": "Which unit would you pick first, and what experience makes that a thoughtful choice?",
+    "ask": "How do you match residents to units, and when would I learn which unit is available for this cohort?"
+  },
+  "050441": {
+    "slug": "stanford-health-care",
+    "name": "Stanford Health Care",
+    "region": "Stanford, CA",
+    "source": "https://careers.stanfordhealthcare.org/us/en/nrpfaq",
+    "label": "Stanford Health Care nurse residency FAQ",
+    "facts": [
+      "The program FAQ says applicants can share non-healthcare work and clinical rotations outside adult medicine.",
+      "The FAQ says applicants can select three specialty preferences in the online application. Stanford Health Care identifies its program as separate from Stanford Children's and Tri-Valley."
+    ],
+    "angle": "Prepare distinct reasons for your top specialties and pick one transferable story from work outside healthcare if it's your strongest example. Verify the program and location rather than treating the Stanford names as interchangeable.",
+    "prompt": "Which experience outside nursing would make you a better teammate here? Give one example.",
+    "ask": "What should applicants understand about how their stated specialty preferences are weighed?"
+  },
+  "050599": {
+    "slug": "uc-davis-medical-center",
+    "name": "UC Davis Medical Center",
+    "region": "Sacramento, CA",
+    "source": "https://hr.ucdavis.edu/jobs/nursing/residency",
+    "label": "UC Davis Health nurse residency hiring guidance",
+    "facts": [
+      "UC Davis Health publishes residency application windows and cohort start dates on its hiring page.",
+      "Its hiring update says departments contact selected applicants to schedule interviews; applications may reach hiring managers at different times."
+    ],
+    "angle": "Anchor your prep to the cohort you actually applied for, not an older date from a discussion thread. Prepare a two-sentence introduction for a department call, plus a question on when to expect the next step.",
+    "prompt": "What did you learn during a placement that changed how you communicate with a team?",
+    "ask": "What are the next steps and expected timing for this unit and this cohort?"
+  },
+  "363303": {
+    "slug": "akron-childrens-hospital",
+    "name": "Akron Children's Hospital",
+    "region": "Akron, OH",
+    "source": "https://careers.akronchildrens.org/new-grad-faqs",
+    "label": "Akron Children's new-graduate RN FAQ",
+    "facts": [
+      "The employer says its selection starts with a recruiter phone interview and may progress to a unit hiring manager interview, then shadowing or additional interviews for finalists.",
+      "The employer explicitly says it uses behavioral interviewing and recommends covering the situation, action and outcome. Its FAQ says Critical Care and Emergency Services strongly prefer experienced nurses."
+    ],
+    "angle": "Use your first practice round for the phone screen and prepare a different example for the manager round. Prioritize two true outcomes, even if they're qualitative, and read the current posting before choosing a unit.",
+    "prompt": "Tell me about a time you explained something unfamiliar to a family member and checked that they understood.",
+    "ask": "For this opening, what does orientation include and how do candidates move from the recruiter conversation to the unit round?"
+  },
+  "053302": {
+    "slug": "childrens-hospital-los-angeles",
+    "name": "Children's Hospital Los Angeles",
+    "region": "Los Angeles, CA",
+    "source": "https://www.chla.org/nursing/rn-residency-pediatrics",
+    "label": "CHLA RN Residency in Pediatrics",
+    "facts": [
+      "CHLA describes a one-year pediatric RN residency that combines bedside training with classroom learning.",
+      "Its published curriculum includes experiential learning in a simulation center and mentorship. Review its program page for the current specialty options."
+    ],
+    "angle": "Prepare a story where you learned through supervised practice and changed your behavior after feedback. For pediatric interest, use an example of communicating thoughtfully with a family, without assuming prior pediatric employment is required.",
+    "prompt": "How did you use feedback from a practice exercise or supervised shift to work differently next time?",
+    "ask": "How does simulation feed into feedback from a resident’s preceptor, and what mentorship continues after initial orientation?"
+  }
+}

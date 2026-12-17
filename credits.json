@@ -1,0 +1,30 @@
+{
+  "nursing-roles": {
+    "creator": "RDNE Stock project",
+    "source": "https://www.pexels.com/photo/nurse-in-blue-scrub-suit-holding-a-clipboard-6129151/",
+    "alt": "Two people in blue scrubs talk at a work station",
+    "width": 780,
+    "height": 520
+  },
+  "hero-nurse": {
+    "creator": "RDNE Stock project",
+    "source": "https://www.pexels.com/photo/nurse-wearing-a-scrub-suit-smiling-6129506/",
+    "alt": "A smiling person wearing blue scrubs",
+    "width": 900,
+    "height": 1350
+  },
+  "hospital-team": {
+    "creator": "Kaboompics",
+    "source": "https://www.pexels.com/photo/health-care-workers-working-together-6627926/",
+    "alt": "Two healthcare workers review a folder in a bright hallway",
+    "width": 780,
+    "height": 520
+  },
+  "practice-notes": {
+    "creator": "Kaboompics",
+    "source": "https://www.pexels.com/photo/person-writing-on-a-notebook-8546578/",
+    "alt": "A person writes in a spiral notebook",
+    "width": 780,
+    "height": 520
+  }
+}
