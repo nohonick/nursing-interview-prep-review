@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = DIST = ROOT
-PHOTO_ORIGIN = 'https://beta.nursing-prep-review.pages.dev'
+PHOTO_ORIGIN = 'https://nursing-interview-prep-review.pages.dev'
 FONT_FILES = ('barlow-LICENSE.txt','barlow-latin-400-normal.woff2','barlow-latin-600-normal.woff2','lora-LICENSE.txt','lora-latin-500-normal.woff2')
 BRAND = 'Nursing Interview Prep'
 CHECKED = 'December 16, 2026'
