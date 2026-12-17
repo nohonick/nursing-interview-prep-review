@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 import shutil
 from urllib.parse import urlparse
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from tempfile import TemporaryDirectory
 from xml.sax.saxutils import escape as xml_escape
 
@@ -154,7 +154,7 @@ class Site:
         allow = [self.origin + p for p,(_,s) in self.pages.items() if s]
         xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{xml_escape(u)}</loc></url>\n' for u in sorted(allow)) + '</urlset>\n'
         (dest / 'sitemap.xml').write_text(xml)
-        (dest / 'robots.txt').write_text('User-agent: *\nDisallow: /\n')
+        (dest / 'robots.txt').write_text('User-agent: Claude-User\nAllow: /\n\nUser-agent: *\nDisallow: /\n')
         safety = '  X-Robots-Tag: noindex, nofollow, noarchive\n  Cache-Control: private, no-store\n'
         (dest / '_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: no-referrer\n  Permissions-Policy: microphone=(), camera=(), geolocation=()\n'+safety)
         (dest / '_redirects').write_text('# Preserve v2 directory profiles without generating thousands of thin pages.\n/hospitals/:id /hospital-profile/ 200\n/interview-tomorrow /get-ready/ 302\n/interview-tomorrow/ /get-ready/ 302\n')
@@ -266,7 +266,8 @@ if __name__ == '__main__':
         photos = a.photo_dir or Path(tmp)
         if not a.photo_dir:
             for name in PHOTO_FILES:
-                with urlopen(PHOTO_ORIGIN+'/photos/'+name, timeout=15) as asset:
+                request = Request(PHOTO_ORIGIN+'/photos/'+name, headers={'User-Agent':'Mozilla/5.0 (compatible; NursingInterviewPrepReview/1.0)'})
+                with urlopen(request, timeout=15) as asset:
                     raw = asset.read(1_000_000)
                 if raw[:4] != b'RIFF' or raw[8:12] != b'WEBP':
                     raise ValueError('Expected WebP: '+name)
